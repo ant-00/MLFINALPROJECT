@@ -1,14 +1,4 @@
-       ___________
-    000\          \
-   00000\          \
-  /  |   \          \
- /   |    \          \
-/    |     \          \
-\    |     /          /
- \   |    /          /
-  \  |   /          /
-   00000/          /
-    000/__________/
+
 HELLO!
 Welcome to Anthony's Machine Learning Final Project for CS 4315.
 This program uses Pytorch for its model and (https://www.kaggle.com/datasets/gpiosenka/cards-image-datasetclassification) for its dataset
